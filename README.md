@@ -7,7 +7,7 @@ This guide is for Linux users who want to install kitty and use this config.
 Open a terminal and run:
 
 ```bash
-git clone <REPO_URL> kitty-config
+git clone https://github.com/tuilaHiu/Kitty_terminal-config-.git
 cd kitty-config
 ```
 
