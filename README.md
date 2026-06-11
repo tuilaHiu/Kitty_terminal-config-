@@ -93,6 +93,8 @@ These mean:
 - `Ctrl+Shift+L` changes the layout
 - `Ctrl+Shift++` makes the font bigger
 - `Ctrl+Shift+-` makes the font smaller
+- `Ctrl + Shift + ]/[` switch Kitty panes
+- `Ctrl + Shift + r` Resize the panes
 
 ## Notes
 
